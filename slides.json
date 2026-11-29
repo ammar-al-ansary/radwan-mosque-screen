@@ -2,5 +2,12 @@
   "version": 1,
   "default_duration_sec": 10,
   "fit": "contain",
-  "slides": []
+  "slides": [
+    {
+      "id": "deploy-test-1795948474",
+      "file": "slides/deploy-test-1795948474.jpg",
+      "duration_sec": null,
+      "active": false
+    }
+  ]
 }
