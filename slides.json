@@ -1,7 +1,7 @@
 {
   "version": 1,
   "default_duration_sec": 60,
-  "fit": "contain",
+  "fit": "cover",
   "slides": [
     {
       "id": "mx1prp2b-ey3e63",
