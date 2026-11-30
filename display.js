@@ -57,7 +57,7 @@
       clearTimeout(timer);
       layers.forEach(function (img) { img.classList.remove("visible"); });
       current = -1;
-      showMessage("لا توجد صور في العرض بعد.\nأضفها من تطبيق «شاشة المسجد».");
+      showMessage("لا توجد صور في العرض بعد.\nأضفها من تطبيق «شاشة جامع الرضوان».");
       return;
     }
     showMessage("");
