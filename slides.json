@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "default_duration_sec": 10,
+  "default_duration_sec": 60,
   "fit": "cover",
   "slides": [
     {
